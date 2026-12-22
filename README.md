@@ -56,6 +56,34 @@ Building scalable web applications, modern SaaS platforms, and AI-powered soluti
 - Next.js and NestJS architecture
 - AI API integrations and RAG applications
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=palwashakhan34&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=palwashakhan34&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=palwashakhan34&theme=tokyonight&hide_border=true" width="70%" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/palwashakhan34">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+
+
+
 ## 🤝 Connect With Me
 
 - GitHub: [@palwashakhan34](https://github.com/palwashakhan34)
